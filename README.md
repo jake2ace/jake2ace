@@ -11,3 +11,5 @@
   - Notes and C experiments on how Windows tracks processes on x64.
 - **[Kernel-Injection](https://github.com/jake2ace/Kernel-Injection)**
   - A simplified Windows driver study with architecture notes in English and Chinese.
+- **[Kernel-Memory](https://github.com/jake2ace/Kernel-Memory)**
+  - Windows x64 kernel memory management study covering 7 access paths, 4 allocation models, protection attributes, and VAD/PTE consistency analysis (EN & ZH).

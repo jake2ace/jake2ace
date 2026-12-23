@@ -11,3 +11,5 @@
   - 通过 C 语言实验，记录 x64 架构下 Windows 如何跟踪进程。
 - **[Kernel-Injection](https://github.com/jake2ace/Kernel-Injection)**
   - 精简版 Windows 驱动学习项目，附中英文架构说明。
+- **[Kernel-Memory](https://github.com/jake2ace/Kernel-Memory)**
+  - Windows x64 内核内存管理机制学习，涵盖 7 种跨进程访问路径、4 种分配模型、保护属性与 VAD/PTE 视图一致性分析（中英文文档）。
